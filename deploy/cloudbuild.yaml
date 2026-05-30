@@ -1,0 +1,18 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - australia-southeast1-docker.pkg.dev/$PROJECT_ID/mdf-analysis/pipeline:$COMMIT_SHA
+      - -t
+      - australia-southeast1-docker.pkg.dev/$PROJECT_ID/mdf-analysis/pipeline:latest
+      - -f
+      - deploy/Dockerfile
+      - .
+
+images:
+  - australia-southeast1-docker.pkg.dev/$PROJECT_ID/mdf-analysis/pipeline:$COMMIT_SHA
+  - australia-southeast1-docker.pkg.dev/$PROJECT_ID/mdf-analysis/pipeline:latest
+
+options:
+  logging: CLOUD_LOGGING_ONLY

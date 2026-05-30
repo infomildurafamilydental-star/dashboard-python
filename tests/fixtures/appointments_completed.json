@@ -1,0 +1,9 @@
+{
+  "appointments": [
+    {"id": "appt-1", "state": "Completed", "practitioner_id": "prac-1", "duration": 60, "online_booking": false, "patient_id": "pat-1", "created_at": "2026-04-01T08:00:00+10:00"},
+    {"id": "appt-2", "state": "Completed", "practitioner_id": "prac-2", "duration": 30, "online_booking": true,  "patient_id": "pat-2", "created_at": "2026-04-01T08:00:00+10:00"},
+    {"id": "appt-5", "state": "Completed", "practitioner_id": "prac-1", "duration": 60, "online_booking": true,  "patient_id": "pat-5", "created_at": "2026-04-01T08:00:00+10:00"},
+    {"id": "appt-6b", "state": "Completed", "practitioner_id": "prac-1", "duration": 45, "online_booking": false, "patient_id": "pat-6", "created_at": "2026-04-10T09:07:00+10:00"}
+  ],
+  "meta": {"total": 4, "total_pages": 1, "current_page": 1}
+}

@@ -1,0 +1,10 @@
+{
+  "payments": [
+    {"id": "p-1", "method": "Eftpos",        "amount": "450.00", "payment_plan_id": 1},
+    {"id": "p-2", "method": "Cash",           "amount": "100.00", "payment_plan_id": 2},
+    {"id": "p-3", "method": "Bank Transfer",  "amount": "220.50", "payment_plan_id": 1},
+    {"id": "p-4", "method": "Stripe",         "amount": "80.00",  "payment_plan_id": 3},
+    {"id": "p-5", "method": "Claim",          "amount": "100.00", "payment_plan_id": null}
+  ],
+  "meta": {"total": 5, "total_pages": 1, "current_page": 1}
+}

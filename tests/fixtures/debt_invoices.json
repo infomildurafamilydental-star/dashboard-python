@@ -1,0 +1,10 @@
+{
+  "invoices": [
+    {"id": "inv-1", "amount": "450.00", "amount_outstanding": "0.0",   "dated_on": "2026-04-09"},
+    {"id": "inv-2", "amount": "500.00", "amount_outstanding": "500.00","dated_on": "2026-04-09"},
+    {"id": "inv-3", "amount": "250.00", "amount_outstanding": "250.00","dated_on": "2026-03-10"},
+    {"id": "inv-4", "amount": "100.00", "amount_outstanding": "100.00","dated_on": "2026-02-08"},
+    {"id": "inv-5", "amount": "80.00",  "amount_outstanding": "80.00", "dated_on": "2025-12-25"}
+  ],
+  "meta": {"total": 5, "total_pages": 1, "current_page": 1}
+}

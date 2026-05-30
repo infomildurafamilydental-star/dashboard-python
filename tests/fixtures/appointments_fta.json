@@ -1,0 +1,6 @@
+{
+  "appointments": [
+    {"id": "appt-3", "state": "Did not attend", "practitioner_id": "prac-1", "duration": 45, "online_booking": false, "patient_id": "pat-3"}
+  ],
+  "meta": {"total": 1, "total_pages": 1, "current_page": 1}
+}

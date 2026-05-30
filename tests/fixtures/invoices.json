@@ -1,0 +1,8 @@
+{
+  "invoices": [
+    {"id": "inv-1", "amount": "450.00", "amount_outstanding": "0.0", "dated_on": "2026-04-02", "practitioner_id": "prac-1"},
+    {"id": "inv-2", "amount": "320.50", "amount_outstanding": "0.0", "dated_on": "2026-04-03", "practitioner_id": "prac-2"},
+    {"id": "inv-3", "amount": "180.00", "amount_outstanding": "0.0", "dated_on": "2026-04-05", "practitioner_id": "prac-1"}
+  ],
+  "meta": {"total": 3, "total_pages": 1, "current_page": 1}
+}

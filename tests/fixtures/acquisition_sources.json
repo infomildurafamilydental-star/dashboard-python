@@ -1,0 +1,8 @@
+{
+  "acquisition_sources": [
+    {"id": "src-1", "name": "Google"},
+    {"id": "src-2", "name": "Referral"},
+    {"id": "src-3", "name": "Walk-in"}
+  ],
+  "meta": {"total": 3, "total_pages": 1, "current_page": 1}
+}

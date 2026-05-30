@@ -1,0 +1,7 @@
+{
+  "appointments": [
+    {"id": "appt-4", "state": "Cancelled", "practitioner_id": "prac-2", "duration": 30, "online_booking": false, "patient_id": "pat-4", "cancelled_at": "2026-04-05T09:00:00+10:00"},
+    {"id": "appt-6", "state": "Cancelled", "practitioner_id": "prac-1", "duration": 45, "online_booking": false, "patient_id": "pat-6", "cancelled_at": "2026-04-10T09:00:00+10:00"}
+  ],
+  "meta": {"total": 2, "total_pages": 1, "current_page": 1}
+}

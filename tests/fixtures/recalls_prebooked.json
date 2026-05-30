@@ -1,0 +1,9 @@
+{
+  "recalls": [
+    {"id": "r-6", "due_date": "2026-04-03", "status": "Completed", "prebooked": true},
+    {"id": "r-7", "due_date": "2026-04-17", "status": "Booked",    "prebooked": true},
+    {"id": "r-8", "due_date": "2026-04-25", "status": "Completed", "prebooked": true},
+    {"id": "r-9", "due_date": "2026-03-10", "status": "Completed", "prebooked": true}
+  ],
+  "meta": {"total": 4, "total_pages": 1, "current_page": 1}
+}

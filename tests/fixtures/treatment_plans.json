@@ -1,0 +1,7 @@
+{
+  "treatment_plans": [
+    {"id": "tp-1", "patient_id": "pat-10", "completed": false},
+    {"id": "tp-2", "patient_id": "pat-11", "completed": false}
+  ],
+  "meta": {"total": 2, "total_pages": 1, "current_page": 1}
+}

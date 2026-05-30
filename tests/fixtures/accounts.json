@@ -1,0 +1,9 @@
+{
+  "accounts": [
+    {"id": "acc-1", "outstanding_balance": 500.00, "days_outstanding": 15},
+    {"id": "acc-2", "outstanding_balance": 250.00, "days_outstanding": 45},
+    {"id": "acc-3", "outstanding_balance": 100.00, "days_outstanding": 75},
+    {"id": "acc-4", "outstanding_balance": 80.00,  "days_outstanding": 120}
+  ],
+  "meta": {"total_count": 4, "next_page": null}
+}

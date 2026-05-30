@@ -1,0 +1,10 @@
+{
+  "takings": [
+    {"id": "t-1", "payment_type": "eftpos",        "amount": 450.00},
+    {"id": "t-2", "payment_type": "cash",           "amount": 100.00},
+    {"id": "t-3", "payment_type": "bank_transfer",  "amount": 220.50},
+    {"id": "t-4", "payment_type": "stripe",         "amount": 80.00},
+    {"id": "t-5", "payment_type": "claim",          "amount": 100.00}
+  ],
+  "meta": {"total_count": 5, "next_page": null}
+}

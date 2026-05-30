@@ -1,0 +1,10 @@
+{
+  "appointments": [
+    {"id": "appt-1", "state": "attended",          "practitioner_id": "prac-1", "duration": 60, "online_booking": false, "patient_id": "pat-1"},
+    {"id": "appt-2", "state": "attended",          "practitioner_id": "prac-2", "duration": 30, "online_booking": true,  "patient_id": "pat-2"},
+    {"id": "appt-3", "state": "failed_to_attend",  "practitioner_id": "prac-1", "duration": 45, "online_booking": false, "patient_id": "pat-3"},
+    {"id": "appt-4", "state": "cancelled",         "practitioner_id": "prac-2", "duration": 30, "online_booking": false, "patient_id": "pat-4", "has_future_appointment": false},
+    {"id": "appt-5", "state": "attended",          "practitioner_id": "prac-1", "duration": 60, "online_booking": true,  "patient_id": "pat-5"}
+  ],
+  "meta": {"total_count": 5, "next_page": null}
+}

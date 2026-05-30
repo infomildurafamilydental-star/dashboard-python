@@ -1,0 +1,40 @@
+{
+  "patients": [
+    {
+      "id": "pat-10",
+      "primary_practitioner_id": "prac-1",
+      "acquisition_source_id": "src-1",
+      "active": true,
+      "mobile_phone": "0400000001",
+      "use_sms": true,
+      "email_address": "pat10@test.com",
+      "use_email": true,
+      "marketing": false,
+      "payment_plan_id": 1
+    },
+    {
+      "id": "pat-11",
+      "primary_practitioner_id": "prac-2",
+      "acquisition_source_id": "src-2",
+      "active": true,
+      "mobile_phone": "0400000002",
+      "use_sms": false,
+      "email_address": null,
+      "use_email": false,
+      "marketing": true,
+      "payment_plan_id": 2
+    },
+    {
+      "id": "pat-12",
+      "primary_practitioner_id": "prac-1",
+      "acquisition_source_id": null,
+      "active": false,
+      "mobile_phone": null,
+      "use_sms": false,
+      "email_address": "pat12@test.com",
+      "use_email": false,
+      "marketing": false
+    }
+  ],
+  "meta": {"total": 3, "total_pages": 1, "current_page": 1}
+}

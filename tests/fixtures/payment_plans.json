@@ -1,0 +1,8 @@
+{
+  "payment_plans": [
+    {"id": 1, "name": "Private - Mildura", "active": true},
+    {"id": 2, "name": "CDBS",              "active": true},
+    {"id": 3, "name": "HCF",               "active": true}
+  ],
+  "meta": {"total": 3, "total_pages": 1, "current_page": 1}
+}

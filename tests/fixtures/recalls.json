@@ -1,0 +1,10 @@
+{
+  "recalls": [
+    {"id": "r-1", "due_date": "2026-04-05", "status": "Booked"},
+    {"id": "r-2", "due_date": "2026-04-12", "status": "Completed"},
+    {"id": "r-3", "due_date": "2026-04-20", "status": "Pending"},
+    {"id": "r-4", "due_date": "2026-03-15", "status": "Booked"},
+    {"id": "r-5", "due_date": "2026-04-28", "status": "Booked"}
+  ],
+  "meta": {"total": 5, "total_pages": 1, "current_page": 1}
+}

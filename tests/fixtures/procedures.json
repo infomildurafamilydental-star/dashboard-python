@@ -1,0 +1,8 @@
+{
+  "procedures": [
+    {"ada_code": "011", "description": "Examination", "fee": 60.00},
+    {"ada_code": "011", "description": "Examination", "fee": 60.00},
+    {"ada_code": "022", "description": "X-Ray",       "fee": 35.00}
+  ],
+  "meta": {"total_count": 3, "next_page": null}
+}

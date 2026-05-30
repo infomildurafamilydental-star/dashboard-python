@@ -1,0 +1,46 @@
+[project]
+name = "mdf-analysis"
+version = "0.1.0"
+description = "Dental clinic analytics pipeline — Dentally API → Firestore"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "tenacity>=8.3",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "google-cloud-firestore>=2.16",
+    "google-auth>=2.29",
+    "structlog>=24.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+]
+dev = [
+    "pytest>=8.2",
+    "google-auth-oauthlib>=1.2",
+    "pytest-asyncio>=0.23",
+    "respx>=0.21",
+    "ruff>=0.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["config", "dentally", "aggregator", "firestore", "validation", "jobs", "api", "gbp"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

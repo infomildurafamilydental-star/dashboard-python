@@ -1,0 +1,12 @@
+{
+  "invoice_item": [
+    {"invoice_id": "inv-1", "name": "011 - Comprehensive Exam", "quantity": 1, "total_price": 60.00},
+    {"invoice_id": "inv-2", "name": "011 - Comprehensive Exam", "quantity": 1, "total_price": 60.00},
+    {"invoice_id": "inv-3", "name": "022 - Scale and Clean",    "quantity": 1, "total_price": 35.00},
+    {"invoice_id": "inv-4", "name": "Deposit",                  "quantity": 1, "total_price": 50.00},
+    {"invoice_id": "inv-5", "name": "013 - Emergency Consult",  "quantity": 1, "total_price": 85.00},
+    {"invoice_id": "inv-5", "name": "022 - Scale and Clean",    "quantity": 1, "total_price": 35.00},
+    {"invoice_id": "inv-6", "name": "014 - Emergency Treatment","quantity": 1, "total_price": 150.00}
+  ],
+  "meta": {"total": 7, "total_pages": 1, "current_page": 1}
+}
